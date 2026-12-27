@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commit Garden</title>
+<meta name="description" content="Write a GitHub name and its repositories grow as a night garden. The ones nobody pushes to wither.">
+<meta name="theme-color" content="#08070b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%230b0a0c'/><circle cx='12.5' cy='18' r='8' fill='%23c4202b'/><circle cx='19.5' cy='18' r='8' fill='%23c4202b'/><path d='M16 12q1-5 5-7' stroke='%23e8e0cf' stroke-width='2' fill='none'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Reenie+Beanie&family=UnifrakturCook:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="plot" aria-label="Garden">
+    <canvas id="scene" tabindex="0" role="img" aria-label="A night garden"></canvas>
+    <div class="intro">
+      <h1>Commit Garden</h1>
+      <p>Every repository is a plant. The ones nobody pushes to wither.</p>
+      <form id="name-form">
+        <label for="name">Write a GitHub name</label>
+        <div class="line">
+          <input id="name" name="user" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="39">
+          <button id="plant" type="submit">Plant it</button>
+        </div>
+        <p id="message" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <aside id="book" class="book" aria-label="Notebook">
+    <div class="page">
+      <header>
+        <h2 id="owner">A sample garden</h2>
+        <p id="tally"></p>
+      </header>
+      <ol id="entries"></ol>
+      <details>
+        <summary>How to read the garden</summary>
+        <ol class="rules">
+          <li>The main language decides the species.</li>
+          <li>A bigger repository grows taller.</li>
+          <li>Roots go down to the year it was created.</li>
+          <li>Stars become blooms, forks become moths, open issues become weeds.</li>
+          <li>A plant is safe for 30 days after a push. Then it starts to lose its leaves.</li>
+          <li>After three years without one it is dead, and gets a headstone.</li>
+          <li>Archived repositories are kept under glass and do not wither further.</li>
+        </ol>
+      </details>
+      <footer>
+        <label><input id="forks" type="checkbox"> Plant forks too</label>
+        <label><input id="motion" type="checkbox"> Motion</label>
+        <button id="save" type="button">Save as picture</button>
+      </footer>
+    </div>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

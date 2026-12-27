@@ -1,0 +1,10 @@
+{
+  "name": "commit-garden",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A night garden grown from anyone's GitHub repositories.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
